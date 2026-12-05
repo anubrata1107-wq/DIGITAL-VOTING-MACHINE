@@ -13,3 +13,4 @@ SOLVES THE PROBLEM OF WHOM
 4. Government and Election Administrators: Supports more accountable and secure election management.
 5. Society and Democracy: Contributes to protecting the integrity and credibility of the electoral process.
 
+https://github.com/anubrata1107-wq/DIGITAL-VOTING-MACHINE/issues/1#issue-6807807016
